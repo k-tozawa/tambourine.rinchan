@@ -1,0 +1,8 @@
+mido
+numpy
+scipy
+sounddevice
+requests
+websockets>=15
+anthropic
+google-genai

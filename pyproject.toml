@@ -1,0 +1,10 @@
+# ruff（リンターとフォーマッター）の設定。ruff check . / ruff format . で使う
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+# servo_pwm.py は、書き換えずにそのまま使うので対象から外す
+extend-exclude = ["servo_pwm.py"]
+
+[tool.ruff.lint]
+# round() の結果を int() にしているところは、numpy 1.x の数（round しても float のまま）のために残す
+ignore = ["RUF046"]

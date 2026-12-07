@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# 認証情報（絶対にコミットしない）
+/secret
+/.env
+/.mimi_token.json
+
+# 録音と録画（練習のデータ）
+/snowball_test.wav
+/song_*.wav
+/recordings/
+/videos/
+
+# りんちゃんが自主練習で覚えた叩き方（ROCK Pi とタンバリンの置き方ごとに違う）
+/learned_hits.json
+
+# 練習レポートの記録（練習のデータ）
+/reports/
+
+# カメラ確認用の画像
+/cam*.jpg
+
+# エディタと Mac が作るファイル
+.*.swp
+.*.swo
+.DS_Store
+
+# ruff
+.ruff_cache/
